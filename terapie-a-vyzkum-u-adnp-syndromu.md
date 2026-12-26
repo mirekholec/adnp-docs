@@ -35,7 +35,7 @@ Již v roce 2015 preklinický výzkum ukázal, že nízké dávky ketaminu mohou
 
 V roce 2020 zahájil [prof. Alexander Kolevzon](https://profiles.mountsinai.org/alexander-kolevzon) na Mount Sinai otevřenou klinickou studii zahrnující 10 dětí s ADNP syndromem. Výsledky publikované v roce 2022 naznačily dobrou snášenlivost a zlepšení některých behaviorálních projevů. Vzhledem k malému počtu pacientů a absenci kontrolní skupiny je úroveň důkazů o účinnosti velmi nízká. [^ https://pubmed.ncbi.nlm.nih.gov/36119806/]
 
-Navazující molekulární analýza z roku 2024 navíc neprokázala významné zvýšení exprese genu ADNP v periferní krvi pacientů. Předpokládaný mechanismus účinku tak nebyl u lidí potvrzen. [^ [https://pubmed.ncbi.nlm.nih.gov/39054328/](https://pubmed.ncbi.nlm.nih.gov/39054328/?utm_source=chatgpt.com)]. Další známý výzkum tohoto směru v současné době neprobíhá.
+Navazující molekulární analýza z roku 2024 navíc neprokázala významné zvýšení exprese genu ADNP v periferní krvi pacientů. Předpokládaný mechanismus účinku tak nebyl u lidí potvrzen. [^ https://pubmed.ncbi.nlm.nih.gov/39054328]. Další známý výzkum tohoto směru v současné době neprobíhá.
 
 > **Stručně:** Nízké dávky ketaminu by mohly stimulovat tvorbu proteinu ADNP a zmírnit některé projevy ADNP syndromu. Pilotní studie u deseti dětí přinesla předběžné pozitivní výsledky, účinnost léčby ani zvýšená tvorba ADNP však nebyly spolehlivě prokázány. V současnosti neprobíhají žádné další známé klinické studie tohoto léčebného přístupu.
 
