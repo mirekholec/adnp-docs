@@ -63,11 +63,11 @@ V listopadu 2025 získal projekt další finanční podporu ve výši 100 000 US
 
 ### Epigenetické mechanismy a inhibice LSD1
 
-V roce 2025 publikoval výzkumný tým pod vedením [**prof. Zhen Yan**](https://medicine.buffalo.edu/faculty/profile.html?ubit=zhenyan&utm_source=chatgpt.com) z University at Buffalo studii zaměřenou na možnosti kompenzace poruch synaptického přenosu prostřednictvím epigenetických mechanismů. Výzkum vychází z hypotézy, že narušenou regulaci genové exprese způsobenou nedostatečnou funkcí proteinu ADNP lze částečně kompenzovat inhibicí enzymu LSD1 (lysin-specifická demetyláza 1). Tento enzym ovlivňuje aktivitu genů prostřednictvím chemických modifikací histonů. [^ [https://doi.org/10.1002/aur.70069](https://doi.org/10.1002/aur.70069?utm_source=chatgpt.com)]
+V roce 2025 publikoval výzkumný tým pod vedením [**prof. Zhen Yan**](https://medicine.buffalo.edu/faculty/profile.html?ubit=zhenyan) z University at Buffalo studii zaměřenou na možnosti kompenzace poruch synaptického přenosu prostřednictvím epigenetických mechanismů. Výzkum vychází z hypotézy, že narušenou regulaci genové exprese způsobenou nedostatečnou funkcí proteinu ADNP lze částečně kompenzovat inhibicí enzymu LSD1 (lysin-specifická demetyláza 1). Tento enzym ovlivňuje aktivitu genů prostřednictvím chemických modifikací histonů. [^ https://doi.org/10.1002/aur.70069]
 
-Podávání inhibitoru GSK-LSD1 v myším modelu ADNP syndromu vedlo ke zlepšení synaptického přenosu a zvýšení exprese některých genů důležitých pro komunikaci mezi neurony. Výraznější terapeutický účinek byl pozorován u samic. [^ [https://doi.org/10.1002/aur.70069](https://doi.org/10.1002/aur.70069?utm_source=chatgpt.com)]
+Podávání inhibitoru GSK-LSD1 v myším modelu ADNP syndromu vedlo ke zlepšení synaptického přenosu a zvýšení exprese některých genů důležitých pro komunikaci mezi neurony. Výraznější terapeutický účinek byl pozorován u samic. [^ https://doi.org/10.1002/aur.70069]
 
-Tento terapeutický přístup se nachází v rané fázi preklinického výzkumu. Jeho účinnost ani bezpečnost nebyly u pacientů s ADNP syndromem dosud ověřeny a klinické studie u těchto pacientů nebyly zahájeny. [^ [https://pmc.ncbi.nlm.nih.gov/articles/PMC13361287/](https://pmc.ncbi.nlm.nih.gov/articles/PMC13361287/?utm_source=chatgpt.com)]
+Tento terapeutický přístup se nachází v rané fázi preklinického výzkumu. Jeho účinnost ani bezpečnost nebyly u pacientů s ADNP syndromem dosud ověřeny a klinické studie u těchto pacientů nebyly zahájeny. [^ https://pmc.ncbi.nlm.nih.gov/articles/PMC13361287]
 
 > **Stručně:** Protein ADNP pomáhá řídit aktivitu dalších genů a vědci se snaží jeho narušenou funkci částečně kompenzovat potlačením enzymu LSD1, který se rovněž podílí na regulaci aktivity genů. U myší tento přístup zlepšil komunikaci mezi nervovými buňkami. Jeho účinnost a bezpečnost u lidí zatím nebyly ověřeny.
 
